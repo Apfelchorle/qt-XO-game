@@ -1,0 +1,21 @@
+# ninja log v7
+19	1948	8054035550780296	game_autogen/timestamp	6cf3323f9c0aa8f6
+19	1948	8054035550780296	game_autogen/mocs_compilation.cpp	6cf3323f9c0aa8f6
+19	1948	8054035550780296	C:/Users/a/OneDrive/Documents/game/build/Desktop_Qt_6_11_1_MinGW_64_bit_Release/game_autogen/timestamp	6cf3323f9c0aa8f6
+19	1948	8054035550780296	C:/Users/a/OneDrive/Documents/game/build/Desktop_Qt_6_11_1_MinGW_64_bit_Release/game_autogen/mocs_compilation.cpp	6cf3323f9c0aa8f6
+1969	11703	8054035553099057	CMakeFiles/game.dir/main.cpp.obj	568d12ad61cea4c3
+1959	11718	8054035552998290	CMakeFiles/game.dir/game_autogen/mocs_compilation.cpp.obj	9774b0a3acefe265
+1980	12900	8054035553197340	CMakeFiles/game.dir/mainwindow.cpp.obj	d2137bf5ef828b46
+12900	13531	8054035662395701	game.exe	38b1fbd718f41d07
+119	511	8054036087282545	game_autogen/timestamp	6cf3323f9c0aa8f6
+119	511	8054036087282545	game_autogen/mocs_compilation.cpp	6cf3323f9c0aa8f6
+119	511	8054036087282545	C:/Users/a/OneDrive/Documents/game/build/Desktop_Qt_6_11_1_MinGW_64_bit_Release/game_autogen/timestamp	6cf3323f9c0aa8f6
+119	511	8054036087282545	C:/Users/a/OneDrive/Documents/game/build/Desktop_Qt_6_11_1_MinGW_64_bit_Release/game_autogen/mocs_compilation.cpp	6cf3323f9c0aa8f6
+512	3851	8054036091177360	CMakeFiles/game.dir/mainwindow.cpp.obj	d2137bf5ef828b46
+3852	4146	8054036124597596	game.exe	38b1fbd718f41d07
+40	289	8054036275900835	game_autogen/timestamp	6cf3323f9c0aa8f6
+40	289	8054036275900835	game_autogen/mocs_compilation.cpp	6cf3323f9c0aa8f6
+40	289	8054036275900835	C:/Users/a/OneDrive/Documents/game/build/Desktop_Qt_6_11_1_MinGW_64_bit_Release/game_autogen/timestamp	6cf3323f9c0aa8f6
+40	289	8054036275900835	C:/Users/a/OneDrive/Documents/game/build/Desktop_Qt_6_11_1_MinGW_64_bit_Release/game_autogen/mocs_compilation.cpp	6cf3323f9c0aa8f6
+292	3549	8054036278416853	CMakeFiles/game.dir/mainwindow.cpp.obj	d2137bf5ef828b46
+3549	3853	8054036310989675	game.exe	38b1fbd718f41d07
